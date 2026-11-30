@@ -1,6 +1,6 @@
 {
   "timezone": "Europe/Kyiv",
-  "last_post_time": "09:49",
+  "last_post_time": "12:11",
   "schedules": {
     "2026-11-29": {
       "subqueues": {
@@ -269,7 +269,7 @@
             "status": "off"
           },
           {
-            "start": "18:00",
+            "start": "17:00",
             "end": "20:00",
             "status": "off"
           }
@@ -277,7 +277,7 @@
         "1.2": [
           {
             "start": "10:00",
-            "end": "12:00",
+            "end": "13:00",
             "status": "off"
           },
           {
@@ -308,7 +308,7 @@
             "status": "off"
           },
           {
-            "start": "14:00",
+            "start": "13:00",
             "end": "16:00",
             "status": "off"
           },
@@ -390,7 +390,7 @@
           },
           {
             "start": "14:00",
-            "end": "16:00",
+            "end": "17:00",
             "status": "off"
           },
           {
@@ -438,7 +438,7 @@
             "status": "off"
           },
           {
-            "start": "16:00",
+            "start": "15:00",
             "end": "18:00",
             "status": "off"
           },
@@ -478,7 +478,7 @@
           },
           {
             "start": "12:00",
-            "end": "14:00",
+            "end": "15:00",
             "status": "off"
           },
           {
@@ -487,7 +487,7 @@
             "status": "off"
           },
           {
-            "start": "20:00",
+            "start": "19:00",
             "end": "22:00",
             "status": "off"
           }
@@ -510,7 +510,7 @@
           },
           {
             "start": "16:00",
-            "end": "18:00",
+            "end": "19:00",
             "status": "off"
           },
           {
