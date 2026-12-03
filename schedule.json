@@ -1,285 +1,7 @@
 {
   "timezone": "Europe/Kyiv",
-  "last_post_time": "23:39",
+  "last_post_time": "00:53",
   "schedules": {
-    "2026-12-02": {
-      "subqueues": {
-        "1.1": [
-          {
-            "start": "02:00",
-            "end": "04:00",
-            "status": "off"
-          },
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "status": "off"
-          },
-          {
-            "start": "15:00",
-            "end": "16:00",
-            "status": "off"
-          },
-          {
-            "start": "18:00",
-            "end": "20:00",
-            "status": "off"
-          },
-          {
-            "start": "22:00",
-            "end": "24:00",
-            "status": "off"
-          }
-        ],
-        "1.2": [
-          {
-            "start": "02:00",
-            "end": "04:00",
-            "status": "off"
-          },
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "status": "off"
-          },
-          {
-            "start": "15:00",
-            "end": "16:00",
-            "status": "off"
-          },
-          {
-            "start": "18:00",
-            "end": "20:00",
-            "status": "off"
-          },
-          {
-            "start": "22:00",
-            "end": "24:00",
-            "status": "off"
-          }
-        ],
-        "2.1": [
-          {
-            "start": "06:00",
-            "end": "08:00",
-            "status": "off"
-          },
-          {
-            "start": "14:00",
-            "end": "16:00",
-            "status": "off"
-          },
-          {
-            "start": "18:00",
-            "end": "20:00",
-            "status": "off"
-          },
-          {
-            "start": "22:00",
-            "end": "24:00",
-            "status": "off"
-          }
-        ],
-        "2.2": [
-          {
-            "start": "06:00",
-            "end": "08:00",
-            "status": "off"
-          },
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "status": "off"
-          },
-          {
-            "start": "14:00",
-            "end": "16:00",
-            "status": "off"
-          },
-          {
-            "start": "18:00",
-            "end": "20:00",
-            "status": "off"
-          },
-          {
-            "start": "22:00",
-            "end": "24:00",
-            "status": "off"
-          }
-        ],
-        "3.1": [
-          {
-            "start": "06:00",
-            "end": "08:00",
-            "status": "off"
-          },
-          {
-            "start": "10:00",
-            "end": "12:00",
-            "status": "off"
-          },
-          {
-            "start": "18:00",
-            "end": "20:00",
-            "status": "off"
-          },
-          {
-            "start": "22:00",
-            "end": "24:00",
-            "status": "off"
-          }
-        ],
-        "3.2": [
-          {
-            "start": "06:00",
-            "end": "08:00",
-            "status": "off"
-          },
-          {
-            "start": "10:00",
-            "end": "12:00",
-            "status": "off"
-          },
-          {
-            "start": "18:00",
-            "end": "20:00",
-            "status": "off"
-          },
-          {
-            "start": "22:00",
-            "end": "24:00",
-            "status": "off"
-          }
-        ],
-        "4.1": [
-          {
-            "start": "08:00",
-            "end": "10:00",
-            "status": "off"
-          },
-          {
-            "start": "16:00",
-            "end": "18:00",
-            "status": "off"
-          },
-          {
-            "start": "20:00",
-            "end": "22:00",
-            "status": "off"
-          }
-        ],
-        "4.2": [
-          {
-            "start": "08:00",
-            "end": "10:00",
-            "status": "off"
-          },
-          {
-            "start": "16:00",
-            "end": "18:00",
-            "status": "off"
-          },
-          {
-            "start": "20:00",
-            "end": "22:00",
-            "status": "off"
-          }
-        ],
-        "5.1": [
-          {
-            "start": "00:00",
-            "end": "02:00",
-            "status": "off"
-          },
-          {
-            "start": "08:00",
-            "end": "10:00",
-            "status": "off"
-          },
-          {
-            "start": "16:00",
-            "end": "18:00",
-            "status": "off"
-          },
-          {
-            "start": "20:00",
-            "end": "22:00",
-            "status": "off"
-          }
-        ],
-        "5.2": [
-          {
-            "start": "00:00",
-            "end": "02:00",
-            "status": "off"
-          },
-          {
-            "start": "08:00",
-            "end": "10:00",
-            "status": "off"
-          },
-          {
-            "start": "16:00",
-            "end": "18:00",
-            "status": "off"
-          },
-          {
-            "start": "20:00",
-            "end": "22:00",
-            "status": "off"
-          }
-        ],
-        "6.1": [
-          {
-            "start": "04:00",
-            "end": "06:00",
-            "status": "off"
-          },
-          {
-            "start": "12:00",
-            "end": "14:00",
-            "status": "off"
-          },
-          {
-            "start": "16:00",
-            "end": "18:00",
-            "status": "off"
-          },
-          {
-            "start": "20:00",
-            "end": "22:00",
-            "status": "off"
-          }
-        ],
-        "6.2": [
-          {
-            "start": "04:00",
-            "end": "06:00",
-            "status": "off"
-          },
-          {
-            "start": "08:00",
-            "end": "10:00",
-            "status": "off"
-          },
-          {
-            "start": "12:00",
-            "end": "14:00",
-            "status": "off"
-          },
-          {
-            "start": "16:00",
-            "end": "18:00",
-            "status": "off"
-          },
-          {
-            "start": "20:00",
-            "end": "22:00",
-            "status": "off"
-          }
-        ]
-      }
-    },
     "2026-12-03": {
       "subqueues": {
         "1.1": [
@@ -602,11 +324,6 @@
       "subqueues": {
         "1.1": [
           {
-            "start": "02:00",
-            "end": "04:00",
-            "status": "off"
-          },
-          {
             "start": "06:00",
             "end": "08:00",
             "status": "off"
@@ -633,11 +350,6 @@
           }
         ],
         "1.2": [
-          {
-            "start": "02:00",
-            "end": "04:00",
-            "status": "off"
-          },
           {
             "start": "06:00",
             "end": "08:00",
@@ -666,11 +378,6 @@
         ],
         "2.1": [
           {
-            "start": "02:00",
-            "end": "04:00",
-            "status": "off"
-          },
-          {
             "start": "10:00",
             "end": "12:00",
             "status": "off"
@@ -692,11 +399,6 @@
           }
         ],
         "2.2": [
-          {
-            "start": "02:00",
-            "end": "04:00",
-            "status": "off"
-          },
           {
             "start": "06:00",
             "end": "08:00",
@@ -779,11 +481,6 @@
         ],
         "4.1": [
           {
-            "start": "04:00",
-            "end": "06:00",
-            "status": "off"
-          },
-          {
             "start": "08:00",
             "end": "10:00",
             "status": "off"
@@ -805,11 +502,6 @@
           }
         ],
         "4.2": [
-          {
-            "start": "04:00",
-            "end": "06:00",
-            "status": "off"
-          },
           {
             "start": "08:00",
             "end": "10:00",
@@ -834,12 +526,7 @@
         "5.1": [
           {
             "start": "00:00",
-            "end": "02:00",
-            "status": "off"
-          },
-          {
-            "start": "04:00",
-            "end": "06:00",
+            "end": "01:00",
             "status": "off"
           },
           {
@@ -866,12 +553,7 @@
         "5.2": [
           {
             "start": "00:00",
-            "end": "02:00",
-            "status": "off"
-          },
-          {
-            "start": "04:00",
-            "end": "06:00",
+            "end": "01:00",
             "status": "off"
           },
           {
@@ -897,11 +579,6 @@
         ],
         "6.1": [
           {
-            "start": "00:00",
-            "end": "02:00",
-            "status": "off"
-          },
-          {
             "start": "08:00",
             "end": "10:00",
             "status": "off"
@@ -923,11 +600,6 @@
           }
         ],
         "6.2": [
-          {
-            "start": "00:00",
-            "end": "02:00",
-            "status": "off"
-          },
           {
             "start": "08:00",
             "end": "10:00",
