@@ -1,6 +1,6 @@
 {
   "timezone": "Europe/Kyiv",
-  "last_post_time": "16:03",
+  "last_post_time": "18:54",
   "schedules": {
     "2026-12-16": {
       "subqueues": {
@@ -544,7 +544,7 @@
             "status": "off"
           },
           {
-            "start": "19:00",
+            "start": "20:00",
             "end": "22:00",
             "status": "off"
           }
