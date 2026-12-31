@@ -1,6 +1,6 @@
 {
   "timezone": "Europe/Kyiv",
-  "last_post_time": "09:42",
+  "last_post_time": "19:48",
   "schedules": {
     "2026-12-30": {
       "subqueues": {
@@ -254,12 +254,12 @@
             "status": "off"
           },
           {
-            "start": "14:00",
+            "start": "15:00",
             "end": "16:00",
             "status": "off"
           },
           {
-            "start": "17:00",
+            "start": "18:00",
             "end": "20:00",
             "status": "off"
           },
@@ -286,7 +286,7 @@
             "status": "off"
           },
           {
-            "start": "14:00",
+            "start": "15:00",
             "end": "16:00",
             "status": "off"
           },
@@ -346,7 +346,7 @@
           },
           {
             "start": "18:00",
-            "end": "21:00",
+            "end": "20:00",
             "status": "off"
           },
           {
@@ -368,7 +368,7 @@
           },
           {
             "start": "14:00",
-            "end": "17:00",
+            "end": "16:00",
             "status": "off"
           },
           {
@@ -377,7 +377,7 @@
             "status": "off"
           },
           {
-            "start": "21:00",
+            "start": "22:00",
             "end": "24:00",
             "status": "off"
           }
@@ -395,7 +395,7 @@
           },
           {
             "start": "14:00",
-            "end": "17:00",
+            "end": "16:00",
             "status": "off"
           },
           {
@@ -417,7 +417,7 @@
           },
           {
             "start": "12:00",
-            "end": "15:00",
+            "end": "14:00",
             "status": "off"
           },
           {
@@ -439,12 +439,12 @@
           },
           {
             "start": "12:00",
-            "end": "15:00",
+            "end": "14:00",
             "status": "off"
           },
           {
             "start": "16:00",
-            "end": "19:00",
+            "end": "18:00",
             "status": "off"
           },
           {
@@ -470,13 +470,13 @@
             "status": "off"
           },
           {
-            "start": "15:00",
+            "start": "16:00",
             "end": "18:00",
             "status": "off"
           },
           {
             "start": "20:00",
-            "end": "23:00",
+            "end": "22:00",
             "status": "off"
           }
         ],
@@ -497,7 +497,7 @@
             "status": "off"
           },
           {
-            "start": "15:00",
+            "start": "16:00",
             "end": "18:00",
             "status": "off"
           },
@@ -534,13 +534,8 @@
             "status": "off"
           },
           {
-            "start": "19:00",
+            "start": "20:00",
             "end": "22:00",
-            "status": "off"
-          },
-          {
-            "start": "23:00",
-            "end": "24:00",
             "status": "off"
           }
         ],
